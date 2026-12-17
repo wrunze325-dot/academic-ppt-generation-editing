@@ -1,0 +1,2 @@
+This intentionally fictional sample demonstrates the interface, not a formal case.
+The observed response was 8 ms in the synthetic benchmark.

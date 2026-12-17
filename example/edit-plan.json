@@ -1,0 +1,10 @@
+{
+  "mode": "edit",
+  "starting_deck": "artifacts/starting-deck.pptx",
+  "evidence": [
+    {"id":"x","file":"source.txt","quote":"The observed response was 8 ms in the synthetic benchmark."}
+  ],
+  "edits": [
+    {"slide":2,"shape_name":"Latency label","expected":"Observed response: 5 ms","text":"Observed response: 8 ms","evidence":["x"]}
+  ]
+}
